@@ -1,0 +1,100 @@
+[
+  {
+    "Full_name": "ifund foundation",
+    "investor_type": [
+      "VC firm"
+    ],
+    "description": "We are a foundation dedicated to regional and local scale energy generation. We invest in renewable energy solutions to stimulate the transition to a sustainable society.",
+    "country_and_city": "Rotterdam, Netherlands",
+    "website": "https://www.openvc.app/fund/ifund%20foundation",
+    "office_address": "Rotterdam, NL",
+    "preferred_contact_channel": [
+      "email"
+    ],
+    "investment_focus_industry": [
+      "sustainability",
+      "battery",
+      "renewables",
+      "solar",
+      "cleantech",
+      "ESG",
+      "environment",
+      "clean tech",
+      "energy",
+      "greentech",
+      "smartgrid",
+      "Sustainable Development Goals",
+      "water",
+      "renewable energy",
+      "grid",
+      "smart grid",
+      "US SDG",
+      "SDG",
+      "renewable",
+      "smartgrids",
+      "sustainable",
+      "green tech",
+      "environmental",
+      "wind",
+      "utilities",
+      "gas",
+      "waste",
+      "climate",
+      "CO2",
+      "recycling",
+      "smart grids",
+      "clean energy",
+      "environnement",
+      "batteries",
+      "photovoltaic",
+      "biodiversity",
+      "environmental impact",
+      "oil",
+      "circular economy"
+    ],
+    "preferred_geography": [
+      "Netherlands"
+    ],
+    "investment_stage": [
+      "Early Revenue"
+    ]
+  },
+  {
+    "Full_name": "Bonfire Ventures (IV)",
+    "investor_type": [
+      "VC"
+    ],
+    "description": "B2B-only VC leading seed rounds with $2-6M cheques, focused on AI-native B2B software. Leads about 95% of its rounds with a board seat and backs 10 to 12 companies a year.",
+    "investor_status": "active",
+    "country_and_city": "United States",
+    "website": "https://fundmomentum.vc/funds/bonfire-ventures-iv",
+    "investment_focus_industry": [
+      "AI/ML",
+      "B2B software"
+    ],
+    "preferred_geography": [
+      "United States"
+    ],
+    "investment_stage": [
+      "Seed"
+    ],
+    "deal_size_range": "$2-6M",
+    "list_of_investors": [
+      {
+        "full_name": "Jim Andelman",
+        "about": "Co-Founder & Managing Director"
+      },
+      {
+        "full_name": "Brett Queener",
+        "about": "Partner / Managing Director"
+      },
+      {
+        "full_name": "Deb Goldstein",
+        "about": "Partner"
+      },
+      {
+        "full_name": "Mark Mullen"
+      }
+    ]
+  }
+]
